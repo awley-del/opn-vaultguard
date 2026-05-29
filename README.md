@@ -30,6 +30,16 @@ OPN VaultGuard lets users create goal-based vaults, deposit native `IOPN`, track
 - Dashboard stats: total vaults, total locked, user active vaults
 - Explorer links for contract and latest transaction
 
+## Screenshots
+
+### Live dApp
+
+![OPN VaultGuard demo](public/screenshots/opn-vaultguard-demo.png)
+
+### OPN Chain contract page
+
+![OPN VaultGuard contract on OPN Explorer](public/screenshots/opn-vaultguard-contract.png)
+
 ## Smart Contract
 
 `contracts/OPNVaultGuard.sol`
