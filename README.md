@@ -12,6 +12,13 @@ OPN VaultGuard lets users create goal-based vaults, deposit native `IOPN`, track
 - Explorer: `https://testnet.iopn.tech`
 - Native symbol: `IOPN`
 
+## Deployment
+
+- Contract: `0xe1D9598Dd692c8a2a773B883616a79E4DeD40Dd9`
+- Deploy tx: `0x75c224d40b4c46df078cd73ff5bfcb8e36e20a113f4492cccd91b62245b9a74b`
+- Explorer: `https://testnet.iopn.tech/address/0xe1D9598Dd692c8a2a773B883616a79E4DeD40Dd9`
+- Status: success on OPN Chain, block `17490938`
+
 ## Features
 
 - Connect wallet with RainbowKit + wagmi

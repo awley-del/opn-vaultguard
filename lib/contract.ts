@@ -9,7 +9,7 @@ export const opnChain = defineChain({
   testnet: true,
 });
 
-export const vaultGuardAddress = (process.env.NEXT_PUBLIC_VAULTGUARD_ADDRESS || "0x0000000000000000000000000000000000000000") as `0x${string}`;
+export const vaultGuardAddress = (process.env.NEXT_PUBLIC_VAULTGUARD_ADDRESS || "0xe1D9598Dd692c8a2a773B883616a79E4DeD40Dd9") as `0x${string}`;
 
 export const vaultGuardAbi = [
   { type: "function", name: "createVault", stateMutability: "nonpayable", inputs: [{ name: "name", type: "string" }, { name: "goalAmount", type: "uint256" }, { name: "unlockTime", type: "uint256" }], outputs: [{ name: "vaultId", type: "uint256" }] },
